@@ -1,0 +1,14 @@
+enable 
+conf t 
+hostname SW-Datacenter
+interface g0/0
+no switchport
+ip add 192.168.1.55 255.255.255.0
+exit
+username admin pri 15 secret eve
+line vty 0 4
+transport input telnet ssh
+login local
+logg syn
+end
+copy run flash:ip_switchport.txt

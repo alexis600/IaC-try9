@@ -1,0 +1,41 @@
+modelo:
+  metadata:
+    proyecto: IaC-try9
+    author: "Alexis Sape"
+  infra:
+    - hostname: "SW-CORE_1"
+      connection: 
+        device_type: "cisco_ios_telnet"
+        host: 192.168.1.51
+        username: admin
+        password: eve
+        global_delay_factor: 1
+    - hostname: "SW-CORE_2"
+      connection: 
+        device_type: "cisco_ios_telnet"
+        host: 192.168.1.52
+        username: admin
+        password: eve
+        global_delay_factor: 1
+    - hostname: "SW-Bld_A"
+      connection: 
+        device_type: "cisco_ios_telnet"
+        host: 192.168.1.53
+        username: admin
+        password: eve
+        global_delay_factor: 1
+    - hostname: "SW-Bld_B"
+      connection: 
+        device_type: "cisco_ios_telnet"
+        host: 192.168.1.54
+        username: admin
+        password: eve
+        global_delay_factor: 1
+    - hostname: "SW-Data_Center"
+      connection: 
+        device_type: "cisco_ios_telnet"
+        host: 192.168.1.55
+        username: admin
+        password: eve
+        global_delay_factor: 1
+    
